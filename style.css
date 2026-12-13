@@ -1,0 +1,37 @@
+body {
+    background-color: #241332;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color:#C084FC;
+    font-size: 40px;
+    margin-top: 40px;
+}
+
+p {
+    color: #E9D5FF;
+    font-size: 18px;
+}
+
+.fizzbuzz {
+    background-color: #9333EA;
+    color: white;
+}
+
+.fizz {
+    background-color:#C084FC;
+    color: #241332;
+}
+
+.buzz { 
+    background-color: #6B21A8;
+    color: white;
+}
+
+.number {
+    background-color: #3B2450;
+    color: #E9D5FF;
+}
