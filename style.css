@@ -35,3 +35,22 @@ p {
     background-color: #3B2450;
     color: #E9D5FF;
 }
+
+main {
+    display: grid; /* turns main in to a grid*/
+    grid-template-columns: repeat(10, fr); /* creates 10 equal width columns*/
+    gap: 10px; /* adds space between boxes*/
+    padding: 20px; /* creates padding */
+}
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
