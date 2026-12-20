@@ -8,7 +8,8 @@ clearButton.addEventListener("click", clearFizzBuzz);
 
 const mainCat = document.querySelector("#mainCat");
 const mainCatSound = new Audio("huh.mp3");
-cat.addEventListener("mouseenter", function(){
+
+mainCat.addEventListener("mouseenter", function(){
          mainCatSound.currentTime = 0;
          mainCatSound.play();
       })
