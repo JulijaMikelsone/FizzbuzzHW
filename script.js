@@ -36,9 +36,10 @@ function generateFizzBuzz(){
       cat.className = "cat-picture";
 
       box.appendChild(cat);
+      
       cat.addEventListener("mouseenter", function(){
-         meowSound.currentTime = 0;
-         meowSound.play();
+         huhSound.currentTime = 0;
+         huhSound.play();
       })
 
     } else if (i % fizz === 0) {
