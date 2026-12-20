@@ -6,13 +6,21 @@ generateButton.addEventListener("click", generateFizzBuzz);
 const clearButton = document.querySelector("#clear");
 clearButton.addEventListener("click", clearFizzBuzz);
 
+let soundUnlocked = false;
+
+document.addEventListener("click", function() {
+    soundUnlocked = true;
+});
+
 const mainCat = document.querySelector("#mainCat");
 const mainCatSound = new Audio("huh.mp3");
 
-mainCat.addEventListener("mouseenter", function(){
-         mainCatSound.currentTime = 0;
-         mainCatSound.play();
-      })
+mainCat.addEventListener("mouseenter", function() {
+    if (soundUnlocked) {
+        mainCatSound.currentTime = 0;
+        mainCatSound.play();
+    }
+});
 
 function generateFizzBuzz(){
     const start = Number(document.querySelector("#start").value); // stores number entered in the Start input
