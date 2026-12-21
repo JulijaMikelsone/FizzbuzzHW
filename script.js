@@ -35,7 +35,7 @@ function generateFizzBuzz(){
         return;
     }
 
-   main.innerHTML = "";
+
 
    for (let i = start; i <= end; i++) {
     
