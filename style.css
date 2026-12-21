@@ -49,13 +49,13 @@ main div { /* gives gen boxes consistent spacing and round corners */
     font-weight: bold;
 
 }
-@media (max-width: 768px) {
+@media (max-width: 768px) { // tablet layout, max 5 columns
     main {
         grid-template-columns: repeat(5, 1fr);
     }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 480px) { // phone layout, max 1
     main {
         grid-template-columns: 1fr;
     }
